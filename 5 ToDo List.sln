@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "5 ToDo List", "5 ToDo List.csproj", "{68035240-AF78-497C-8F8F-CCD4CA5DF62A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68035240-AF78-497C-8F8F-CCD4CA5DF62A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68035240-AF78-497C-8F8F-CCD4CA5DF62A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68035240-AF78-497C-8F8F-CCD4CA5DF62A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68035240-AF78-497C-8F8F-CCD4CA5DF62A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C54C7933-2FD0-4D7A-8371-6692450A76D2}
+	EndGlobalSection
+EndGlobal
